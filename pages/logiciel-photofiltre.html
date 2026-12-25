@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="photofiltre">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoFiltre · Améthystème</title>
+<meta name="description" content="PhotoFiltre : La retouche photo simple, en français. Gratuit, 18,1 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-photo-et-images.html">Photo et images</a><span aria-hidden="true"> › </span><span aria-current="page">PhotoFiltre</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/Photo%20et%20images/PhotoFiltre/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de PhotoFiltre, en taille réelle"><img src="../Programmes/Photo%20et%20images/PhotoFiltre/Screenshot.png" data-secours="../_site/miniatures/l-photofiltre.jpg" alt="Site officiel de PhotoFiltre" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="PhotoFiltre"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">P</span><span class="l" style="--i:1">h</span><span class="l" style="--i:2">o</span><span class="l" style="--i:3">t</span><span class="l" style="--i:4">o</span><span class="l" style="--i:5">F</span><span class="l" style="--i:6">i</span><span class="l" style="--i:7">l</span><span class="l" style="--i:8">t</span><span class="l" style="--i:9">r</span><span class="l" style="--i:10">e</span></span></span></h1>
+  <p class="fiche-slogan">La retouche photo simple, en français</p>
+  <p class="intro">PhotoFiltre réunit les réglages courants et une large gamme de filtres dans une interface claire. Il convient à la retouche rapide comme à la préparation d’images pour le web.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b> Gratuit pour un usage privé ; une licence est demandée pour un usage professionnel</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/Photo%20et%20images/PhotoFiltre/photofiltre11.7.0_fr_setup.exe" download>Télécharger · 18,1 Mo</a><a class="bouton" href="https://www.photofiltre-studio.com/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="202" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>Consultez la licence sur le site officiel pour un usage en entreprise. Installateur non signé.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Luminosité, contraste et saturation</li><li>Filtres artistiques</li><li>Calques</li><li>Sélections et formes</li><li>Traitement par lots</li><li>Texte et cadres</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Prise en main immédiate</li><li>Très léger</li><li>Logiciel français</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Cliquez sur « Télécharger » puis ouvrez le fichier.</li><li>Validez la demande d’autorisation de Windows.</li><li>Suivez l’assistant et lisez chaque écran.</li><li>Lancez le programme depuis le menu Démarrer.</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>photofiltre11.7.0_fr_setup.exe</dd></div><div><dt>Version</dt><dd>11.7.0 (français)</dd></div><div><dt>Systèmes</dt><dd>Windows</dd></div><div><dt>Usage</dt><dd>Retouche photo</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>96c9313589827bc424fccf451dd56cad83f3091bed401cc83f8ec807727a682f</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="96c9313589827bc424fccf451dd56cad83f3091bed401cc83f8ec807727a682f" data-quoi="empreinte de PhotoFiltre">Copier l’empreinte</button><a class="bouton" href="essai.html#photofiltre">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/Photo%20et%20images/PhotoFiltre/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-rednotebook">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="201" style="--c1:#3d2b3e;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-paint-net.html"><span class="cristal-vue"><img src="../_site/miniatures/l-paint-net.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">paint.net</span><span class="cristal-usage">Éditeur photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>90,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="201" aria-pressed="false" aria-label="paint.net dans la trousse">＋</button></article><article class="cristal" data-i="197" style="--c1:#52687d;--c2:#304855"><a class="cristal-lien" href="../pages/logiciel-gimp.html"><span class="cristal-vue"><img src="../_site/miniatures/l-gimp.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">GIMP</span><span class="cristal-usage">Éditeur photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>185,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="197" aria-pressed="false" aria-label="GIMP dans la trousse">＋</button></article><article class="cristal" data-i="200" style="--c1:#ffffff;--c2:#010101"><a class="cristal-lien" href="../pages/logiciel-lightzone.html"><span class="cristal-vue"><img src="../_site/miniatures/l-lightzone.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">LightZone</span><span class="cristal-usage">Retouche photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>56,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="200" aria-pressed="false" aria-label="LightZone dans la trousse">＋</button></article><article class="cristal" data-i="203" style="--c1:#eb363d;--c2:#b54ea4"><a class="cristal-lien" href="../pages/logiciel-pinta.html"><span class="cristal-vue"><img src="../_site/miniatures/l-pinta.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Pinta</span><span class="cristal-usage">Dessin et retouche</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>60,7 Mo</small></span></a><button type="button" class="ajouter" data-trousse="203" aria-pressed="false" aria-label="Pinta dans la trousse">＋</button></article><article class="cristal" data-i="205" style="--c1:#925952;--c2:#302830"><a class="cristal-lien" href="../pages/logiciel-xnview-mp.html"><span class="cristal-vue"><img src="../_site/miniatures/l-xnview-mp.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">XnView MP</span><span class="cristal-usage">Visionneuse photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>76,1 Mo</small></span></a><button type="button" class="ajouter" data-trousse="205" aria-pressed="false" aria-label="XnView MP dans la trousse">＋</button></article><article class="cristal" data-i="193" style="--c1:#0f172a;--c2:#2a384e"><a class="cristal-lien" href="../pages/logiciel-chasys-draw-ies.html"><span class="cristal-vue"><img src="../_site/miniatures/l-chasys-draw-ies.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Chasys Draw IES</span><span class="cristal-usage">Éditeur photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>49,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="193" aria-pressed="false" aria-label="Chasys Draw IES dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-paint-net.html" rel="prev">← paint.net</a><a class="bouton" href="logiciel-pinta.html" rel="next">Pinta →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

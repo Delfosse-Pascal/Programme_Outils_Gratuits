@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="audacity">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audacity · Améthystème</title>
+<meta name="description" content="Audacity : Enregistrer et monter du son. Open source, 49,8 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-audio-et-creation-musicale.html">Audio et création musicale</a><span aria-hidden="true"> › </span><span aria-current="page">Audacity</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/Audio%20et%20cr%C3%A9ation%20musicale/Audacity/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de Audacity, en taille réelle"><img src="../Programmes/Audio%20et%20cr%C3%A9ation%20musicale/Audacity/Screenshot.png" data-secours="../_site/miniatures/l-audacity.jpg" alt="Site officiel de Audacity" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="Audacity"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">A</span><span class="l" style="--i:1">u</span><span class="l" style="--i:2">d</span><span class="l" style="--i:3">a</span><span class="l" style="--i:4">c</span><span class="l" style="--i:5">i</span><span class="l" style="--i:6">t</span><span class="l" style="--i:7">y</span></span></span></h1>
+  <p class="fiche-slogan">Enregistrer et monter du son</p>
+  <p class="intro">Audacity enregistre un micro ou un instrument, puis coupe, nettoie et mixe plusieurs pistes. Il sert autant aux podcasts qu’à la numérisation de disques.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◆</i> Open source</b> Licence GNU GPL v3</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/Audio%20et%20cr%C3%A9ation%20musicale/Audacity/audacity-win-4.0.2-x86_64.msi" download>Télécharger · 49,8 Mo</a><a class="bouton" href="https://www.audacityteam.org/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="17" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>La version 4 a renouvelé l’interface : d’anciens tutoriels peuvent différer.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Enregistrement multipiste</li><li>Coupe et mixage</li><li>Réduction du bruit</li><li>Effets et égaliseur</li><li>Greffons VST</li><li>Export MP3, WAV et FLAC</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Référence gratuite</li><li>Interface en français</li><li>Beaucoup de tutoriels</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Cliquez sur « Télécharger » puis ouvrez le fichier MSI.</li><li>Suivez l’assistant Windows Installer.</li><li>Validez la demande d’autorisation.</li><li>Lancez le programme depuis le menu Démarrer.</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>audacity-win-4.0.2-x86_64.msi</dd></div><div><dt>Version</dt><dd>4.0.2</dd></div><div><dt>Systèmes</dt><dd>Windows, macOS, Linux</dd></div><div><dt>Usage</dt><dd>Enregistrement audio</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>ff6cad670befee96fee563056965fa5e17bfa8c7ea3aba10c461c18799409e22</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="ff6cad670befee96fee563056965fa5e17bfa8c7ea3aba10c461c18799409e22" data-quoi="empreinte de Audacity">Copier l’empreinte</button><a class="bouton" href="essai.html#audacity">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/Audio%20et%20cr%C3%A9ation%20musicale/Audacity/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-audacity">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="19" style="--c1:#ebb673;--c2:#ffe4c2"><a class="cristal-lien" href="../pages/logiciel-freemake-audio-converter.html"><span class="cristal-vue"><img src="../_site/miniatures/l-freemake-audio-converter.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Freemake Audio Converter</span><span class="cristal-usage">Conversion audio</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◈</i> Freemium</b><small>1 Mo</small></span></a><button type="button" class="ajouter" data-trousse="19" aria-pressed="false" aria-label="Freemake Audio Converter dans la trousse">＋</button></article><article class="cristal" data-i="26" style="--c1:#000000;--c2:#272829"><a class="cristal-lien" href="../pages/logiciel-sonobus.html"><span class="cristal-vue"><img src="../_site/miniatures/l-sonobus.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">SonoBus</span><span class="cristal-usage">Musique à distance</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>81,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="26" aria-pressed="false" aria-label="SonoBus dans la trousse">＋</button></article><article class="cristal" data-i="20" style="--c1:#fdfdfd;--c2:#bbbecb"><a class="cristal-lien" href="../pages/logiciel-hydrogen.html"><span class="cristal-vue"><img src="../_site/miniatures/l-hydrogen.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Hydrogen</span><span class="cristal-usage">Boîte à rythmes</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>47,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="20" aria-pressed="false" aria-label="Hydrogen dans la trousse">＋</button></article><article class="cristal" data-i="18" style="--c1:#5973a3;--c2:#e6edff"><a class="cristal-lien" href="../pages/logiciel-fre-ac.html"><span class="cristal-vue"><img src="../_site/miniatures/l-fre-ac.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">fre:ac</span><span class="cristal-usage">Conversion audio</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>24,6 Mo</small></span></a><button type="button" class="ajouter" data-trousse="18" aria-pressed="false" aria-label="fre:ac dans la trousse">＋</button></article><article class="cristal" data-i="23" style="--c1:#4b3f3d;--c2:#141414"><a class="cristal-lien" href="../pages/logiciel-mixxx.html"><span class="cristal-vue"><img src="../_site/miniatures/l-mixxx.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Mixxx</span><span class="cristal-usage">Mixage DJ</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>139,1 Mo</small></span></a><button type="button" class="ajouter" data-trousse="23" aria-pressed="false" aria-label="Mixxx dans la trousse">＋</button></article><article class="cristal" data-i="27" style="--c1:#af741c;--c2:#73430f"><a class="cristal-lien" href="../pages/logiciel-zrythm.html"><span class="cristal-vue"><img src="../_site/miniatures/l-zrythm.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Zrythm</span><span class="cristal-usage">Production musicale</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◈</i> Freemium</b><small>118,4 Mo</small></span></a><button type="button" class="ajouter" data-trousse="27" aria-pressed="false" aria-label="Zrythm dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-zrythm.html" rel="prev">← Zrythm</a><a class="bouton" href="logiciel-fre-ac.html" rel="next">fre:ac →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

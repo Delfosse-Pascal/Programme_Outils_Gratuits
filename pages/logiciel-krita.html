@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="krita">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krita · Améthystème</title>
+<meta name="description" content="Krita : La peinture numérique libre. Open source, 165,7 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-dessin-et-polices.html">Dessin et polices</a><span aria-hidden="true"> › </span><span aria-current="page">Krita</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/Dessin%20et%20polices/Krita/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de Krita, en taille réelle"><img src="../Programmes/Dessin%20et%20polices/Krita/Screenshot.png" data-secours="../_site/miniatures/l-krita.jpg" alt="Site officiel de Krita" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="Krita"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">K</span><span class="l" style="--i:1">r</span><span class="l" style="--i:2">i</span><span class="l" style="--i:3">t</span><span class="l" style="--i:4">a</span></span></span></h1>
+  <p class="fiche-slogan">La peinture numérique libre</p>
+  <p class="intro">Krita est conçu par des artistes pour l’illustration, la bande dessinée et l’animation. Il gère les tablettes graphiques et propose une centaine de pinceaux.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◆</i> Open source</b> Licence GNU GPL v3</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/Dessin%20et%20polices/Krita/krita-x64-5.3.5-setup.exe" download>Télécharger · 165,7 Mo</a><a class="bouton" href="https://krita.org/fr/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="71" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>Les versions vendues dans les boutiques financent le projet ; celle du site est identique et gratuite.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Moteurs de pinceaux avancés</li><li>Stabilisateur de trait</li><li>Animation image par image</li><li>Calques et masques</li><li>Gestion des couleurs</li><li>Outils pour la bande dessinée</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Pensé pour le dessin</li><li>Interface en français</li><li>Gratuit et sans abonnement</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Cliquez sur « Télécharger » puis ouvrez le fichier.</li><li>Validez la demande d’autorisation de Windows.</li><li>Suivez l’assistant et lisez chaque écran.</li><li>Lancez le programme depuis le menu Démarrer.</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>krita-x64-5.3.5-setup.exe</dd></div><div><dt>Version</dt><dd>5.3.5</dd></div><div><dt>Systèmes</dt><dd>Windows, macOS, Linux, Android</dd></div><div><dt>Usage</dt><dd>Dessin et peinture</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>c21930c3d409519a873d3de9793068df954c21a4209c3ac42ef7732f82beaf27</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="c21930c3d409519a873d3de9793068df954c21a4209c3ac42ef7732f82beaf27" data-quoi="empreinte de Krita">Copier l’empreinte</button><a class="bouton" href="essai.html#krita">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/Dessin%20et%20polices/Krita/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-officesuite">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="72" style="--c1:#dfe7ed;--c2:#464847"><a class="cristal-lien" href="../pages/logiciel-mypaint.html"><span class="cristal-vue"><img src="../_site/miniatures/l-mypaint.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">MyPaint</span><span class="cristal-usage">Dessin et peinture</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>38,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="72" aria-pressed="false" aria-label="MyPaint dans la trousse">＋</button></article><article class="cristal" data-i="67" style="--c1:#af4e3f;--c2:#d38562"><a class="cristal-lien" href="../pages/logiciel-firealpaca.html"><span class="cristal-vue"><img src="../_site/miniatures/l-firealpaca.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">FireAlpaca</span><span class="cristal-usage">Dessin et peinture numérique</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>58,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="67" aria-pressed="false" aria-label="FireAlpaca dans la trousse">＋</button></article><article class="cristal" data-i="70" style="--c1:#e5d1bc;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-inkscape.html"><span class="cristal-vue"><img src="../_site/miniatures/l-inkscape.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Inkscape</span><span class="cristal-usage">Dessin vectoriel</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>118,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="70" aria-pressed="false" aria-label="Inkscape dans la trousse">＋</button></article><article class="cristal" data-i="73" style="--c1:#7a6b63;--c2:#9b9991"><a class="cristal-lien" href="../pages/logiciel-sk1.html"><span class="cristal-vue"><img src="../_site/miniatures/l-sk1.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">sK1</span><span class="cristal-usage">Dessin vectoriel</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>50,9 Mo</small></span></a><button type="button" class="ajouter" data-trousse="73" aria-pressed="false" aria-label="sK1 dans la trousse">＋</button></article><article class="cristal" data-i="65" style="--c1:#00597d;--c2:#cad1d4"><a class="cristal-lien" href="../pages/logiciel-birdfont.html"><span class="cristal-vue"><img src="../_site/miniatures/l-birdfont.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Birdfont</span><span class="cristal-usage">Création de polices</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◈</i> Freemium</b><small>17,6 Mo</small></span></a><button type="button" class="ajouter" data-trousse="65" aria-pressed="false" aria-label="Birdfont dans la trousse">＋</button></article><article class="cristal" data-i="66" style="--c1:#691c44;--c2:#7ccf9c"><a class="cristal-lien" href="../pages/logiciel-corel.html"><span class="cristal-vue"><img src="../_site/miniatures/l-corel.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Corel</span><span class="cristal-usage">Création graphique</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">⬖</i> Payant</b><small>2,3 Mo</small></span></a><button type="button" class="ajouter" data-trousse="66" aria-pressed="false" aria-label="Corel dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-inkscape.html" rel="prev">← Inkscape</a><a class="bouton" href="logiciel-mypaint.html" rel="next">MyPaint →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="fossil">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fossil · Améthystème</title>
+<meta name="description" content="Fossil : Gestion de versions, tickets et wiki en un seul fichier. Open source, 3,9 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-developpement.html">Développement</a><span aria-hidden="true"> › </span><span aria-current="page">Fossil</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/D%C3%A9veloppement/Fossil/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de Fossil, en taille réelle"><img src="../Programmes/D%C3%A9veloppement/Fossil/Screenshot.png" data-secours="../_site/miniatures/l-fossil.jpg" alt="Site officiel de Fossil" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="Fossil"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">F</span><span class="l" style="--i:1">o</span><span class="l" style="--i:2">s</span><span class="l" style="--i:3">s</span><span class="l" style="--i:4">i</span><span class="l" style="--i:5">l</span></span></span></h1>
+  <p class="fiche-slogan">Gestion de versions, tickets et wiki en un seul fichier</p>
+  <p class="intro">Fossil réunit dans un exécutable unique la gestion du code, le suivi des tickets, un wiki et un forum. Il est l’œuvre du créateur de SQLite.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◆</i> Open source</b> Licence BSD à deux clauses</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/D%C3%A9veloppement/Fossil/fossil-w64-2.28.zip" download>Télécharger · 3,9 Mo</a><a class="bouton" href="https://fossil-scm.org/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="80" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>Outil en ligne de commande : décompressez l’archive et placez fossil.exe dans votre PATH.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Gestion de versions distribuée</li><li>Suivi des tickets</li><li>Wiki et forum</li><li>Interface web intégrée</li><li>Synchronisation automatique</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Un seul fichier</li><li>Tout est intégré</li><li>Très fiable</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Cliquez sur « Télécharger ».</li><li>Extrayez l’archive dans un dossier de votre choix.</li><li>Lisez le fichier README ou la documentation officielle.</li><li>Suivez la procédure prévue pour votre système.</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>fossil-w64-2.28.zip</dd></div><div><dt>Version</dt><dd>2.28 (64 bits)</dd></div><div><dt>Systèmes</dt><dd>Windows, macOS, Linux</dd></div><div><dt>Usage</dt><dd>Gestion de versions</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>51283885e86aee10c5e9a8936d852f94d7391db5daf590faf1de4bae9eac7dae</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="51283885e86aee10c5e9a8936d852f94d7391db5daf590faf1de4bae9eac7dae" data-quoi="empreinte de Fossil">Copier l’empreinte</button><a class="bouton" href="essai.html#fossil">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/D%C3%A9veloppement/Fossil/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-greenstone">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="83" style="--c1:#b18e88;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-gogs.html"><span class="cristal-vue"><img src="../_site/miniatures/l-gogs.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Gogs</span><span class="cristal-usage">Hébergement Git</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>41,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="83" aria-pressed="false" aria-label="Gogs dans la trousse">＋</button></article><article class="cristal" data-i="81" style="--c1:#f0f0e8;--c2:#d3bcb0"><a class="cristal-lien" href="../pages/logiciel-git.html"><span class="cristal-vue"><img src="../_site/miniatures/l-git.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Git</span><span class="cristal-usage">Gestion de versions</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>75,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="81" aria-pressed="false" aria-label="Git dans la trousse">＋</button></article><article class="cristal" data-i="76" style="--c1:#425260;--c2:#292c34"><a class="cristal-lien" href="../pages/logiciel-codelite.html"><span class="cristal-vue"><img src="../_site/miniatures/l-codelite.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">CodeLite</span><span class="cristal-usage">Développement C et C++</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>71,4 Mo</small></span></a><button type="button" class="ajouter" data-trousse="76" aria-pressed="false" aria-label="CodeLite dans la trousse">＋</button></article><article class="cristal" data-i="79" style="--c1:#80754e;--c2:#b6a98b"><a class="cristal-lien" href="../pages/logiciel-eric-ide.html"><span class="cristal-vue"><img src="../_site/miniatures/l-eric-ide.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Eric IDE</span><span class="cristal-usage">Développement Python</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>20 Mo</small></span></a><button type="button" class="ajouter" data-trousse="79" aria-pressed="false" aria-label="Eric IDE dans la trousse">＋</button></article><article class="cristal" data-i="86" style="--c1:#73a06d;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-npm.html"><span class="cristal-vue"><img src="../_site/miniatures/l-npm.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">npm</span><span class="cristal-usage">Gestion de paquets</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>36,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="86" aria-pressed="false" aria-label="npm dans la trousse">＋</button></article><article class="cristal" data-i="75" style="--c1:#7f48c0;--c2:#065a9b"><a class="cristal-lien" href="../pages/logiciel-bugzilla.html"><span class="cristal-vue"><img src="../_site/miniatures/l-bugzilla.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Bugzilla</span><span class="cristal-usage">Suivi de bugs</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>85,7 Mo</small></span></a><button type="button" class="ajouter" data-trousse="75" aria-pressed="false" aria-label="Bugzilla dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-eric-ide.html" rel="prev">← Eric IDE</a><a class="bouton" href="logiciel-git.html" rel="next">Git →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

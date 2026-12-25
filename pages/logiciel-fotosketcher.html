@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="fotosketcher">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FotoSketcher · Améthystème</title>
+<meta name="description" content="FotoSketcher : Transformer une photo en peinture. Gratuit, 72,1 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-photo-et-images.html">Photo et images</a><span aria-hidden="true"> › </span><span aria-current="page">FotoSketcher</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/Photo%20et%20images/FotoSketcher/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de FotoSketcher, en taille réelle"><img src="../Programmes/Photo%20et%20images/FotoSketcher/Screenshot.png" data-secours="../_site/miniatures/l-fotosketcher.jpg" alt="Site officiel de FotoSketcher" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="FotoSketcher"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">F</span><span class="l" style="--i:1">o</span><span class="l" style="--i:2">t</span><span class="l" style="--i:3">o</span><span class="l" style="--i:4">S</span><span class="l" style="--i:5">k</span><span class="l" style="--i:6">e</span><span class="l" style="--i:7">t</span><span class="l" style="--i:8">c</span><span class="l" style="--i:9">h</span><span class="l" style="--i:10">e</span><span class="l" style="--i:11">r</span></span></span></h1>
+  <p class="fiche-slogan">Transformer une photo en peinture</p>
+  <p class="intro">FotoSketcher applique à vos photos un style de peinture, d’aquarelle, de croquis ou de bande dessinée. Vous choisissez un effet, ajustez quelques réglages et enregistrez en pleine résolution.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b> Gratuit, dons acceptés</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/Photo%20et%20images/FotoSketcher/FotoSketcher_Studio_Setup_4.90.exe" download>Télécharger · 72,1 Mo</a><a class="bouton" href="https://fotosketcher.com/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="196" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>L’ancienne version 3.98 reste disponible sur le site pour les PC plus anciens. Refusez les publicités « Download » affichées à côté du vrai lien.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Styles peinture, crayon et aquarelle</li><li>Réglages simples</li><li>Cadres et légendes</li><li>Traitement par lots</li><li>Enregistrement en pleine résolution</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Aucun compte à créer</li><li>Résultat immédiat</li><li>Facile pour les débutants</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Cliquez sur « Télécharger » puis ouvrez le fichier.</li><li>Validez la demande d’autorisation de Windows.</li><li>Suivez l’assistant et lisez chaque écran.</li><li>Lancez le programme depuis le menu Démarrer.</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>FotoSketcher_Studio_Setup_4.90.exe</dd></div><div><dt>Version</dt><dd>Studio 4.90</dd></div><div><dt>Systèmes</dt><dd>Windows, macOS</dd></div><div><dt>Usage</dt><dd>Dessin et peinture</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>e44b0acefecc281f370e97e7da5d913b33719c7090ac2d40477dfa7247371999</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="e44b0acefecc281f370e97e7da5d913b33719c7090ac2d40477dfa7247371999" data-quoi="empreinte de FotoSketcher">Copier l’empreinte</button><a class="bouton" href="essai.html#fotosketcher">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/Photo%20et%20images/FotoSketcher/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-zrythm">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="202" style="--c1:#7c7c7c;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-photofiltre.html"><span class="cristal-vue"><img src="../_site/miniatures/l-photofiltre.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">PhotoFiltre</span><span class="cristal-usage">Retouche photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>18,1 Mo</small></span></a><button type="button" class="ajouter" data-trousse="202" aria-pressed="false" aria-label="PhotoFiltre dans la trousse">＋</button></article><article class="cristal" data-i="198" style="--c1:#031626;--c2:#455849"><a class="cristal-lien" href="../pages/logiciel-jalbum.html"><span class="cristal-vue"><img src="../_site/miniatures/l-jalbum.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">jAlbum</span><span class="cristal-usage">Albums photo en ligne</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◈</i> Freemium</b><small>376,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="198" aria-pressed="false" aria-label="jAlbum dans la trousse">＋</button></article><article class="cristal" data-i="201" style="--c1:#3d2b3e;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-paint-net.html"><span class="cristal-vue"><img src="../_site/miniatures/l-paint-net.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">paint.net</span><span class="cristal-usage">Éditeur photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>90,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="201" aria-pressed="false" aria-label="paint.net dans la trousse">＋</button></article><article class="cristal" data-i="200" style="--c1:#ffffff;--c2:#010101"><a class="cristal-lien" href="../pages/logiciel-lightzone.html"><span class="cristal-vue"><img src="../_site/miniatures/l-lightzone.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">LightZone</span><span class="cristal-usage">Retouche photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>56,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="200" aria-pressed="false" aria-label="LightZone dans la trousse">＋</button></article><article class="cristal" data-i="204" style="--c1:#9c186a;--c2:#d5cd85"><a class="cristal-lien" href="../pages/logiciel-rawtherapee.html"><span class="cristal-vue"><img src="../_site/miniatures/l-rawtherapee.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">RawTherapee</span><span class="cristal-usage">Développement RAW</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>47,3 Mo</small></span></a><button type="button" class="ajouter" data-trousse="204" aria-pressed="false" aria-label="RawTherapee dans la trousse">＋</button></article><article class="cristal" data-i="203" style="--c1:#eb363d;--c2:#b54ea4"><a class="cristal-lien" href="../pages/logiciel-pinta.html"><span class="cristal-vue"><img src="../_site/miniatures/l-pinta.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Pinta</span><span class="cristal-usage">Dessin et retouche</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>60,7 Mo</small></span></a><button type="button" class="ajouter" data-trousse="203" aria-pressed="false" aria-label="Pinta dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-darktable.html" rel="prev">← darktable</a><a class="bouton" href="logiciel-gimp.html" rel="next">GIMP →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

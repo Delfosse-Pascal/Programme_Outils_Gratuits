@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="lifeograph">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lifeograph · Améthystème</title>
+<meta name="description" content="Lifeograph : Un journal privé et chiffré. Open source, 57,5 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-notes-taches-et-projets.html">Notes, tâches et projets</a><span aria-hidden="true"> › </span><span aria-current="page">Lifeograph</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/Notes%2C%20t%C3%A2ches%20et%20projets/Lifeograph/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de Lifeograph, en taille réelle"><img src="../Programmes/Notes%2C%20t%C3%A2ches%20et%20projets/Lifeograph/Screenshot.png" data-secours="../_site/miniatures/l-lifeograph.jpg" alt="Site officiel de Lifeograph" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="Lifeograph"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">L</span><span class="l" style="--i:1">i</span><span class="l" style="--i:2">f</span><span class="l" style="--i:3">e</span><span class="l" style="--i:4">o</span><span class="l" style="--i:5">g</span><span class="l" style="--i:6">r</span><span class="l" style="--i:7">a</span><span class="l" style="--i:8">p</span><span class="l" style="--i:9">h</span></span></span></h1>
+  <p class="fiche-slogan">Un journal privé et chiffré</p>
+  <p class="intro">Lifeograph tient un journal hors ligne avec étiquettes, chapitres et tâches. Le fichier peut être chiffré par mot de passe.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◆</i> Open source</b> Licence GNU GPL v3</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/Notes%2C%20t%C3%A2ches%20et%20projets/Lifeograph/Lifeograph-3.1.5-win64-portable.7z" download>Télécharger · 57,5 Mo</a><a class="bouton" href="https://lifeograph.sourceforge.net/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="182" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>Un mot de passe perdu rend le journal illisible. L’archive .7z s’ouvre avec 7-Zip.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Journal chiffré</li><li>Étiquettes et filtres</li><li>Tâches</li><li>Graphiques</li><li>Mise en forme automatique</li><li>Carte des lieux</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Entièrement hors ligne</li><li>Libre</li><li>Version portable</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Extrayez l’archive .7z avec 7-Zip</li><li>Ouvrez le dossier obtenu</li><li>Lancez le programme Lifeograph</li><li>Créez un journal et choisissez un mot de passe</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>Lifeograph-3.1.5-win64-portable.7z</dd></div><div><dt>Version</dt><dd>3.1.5</dd></div><div><dt>Systèmes</dt><dd>Windows, Linux, Android</dd></div><div><dt>Usage</dt><dd>Journal intime</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>de698a95e776da8725a6256e02ed5d89d2f9b7bf03426cbe2c5103847ff44763</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="de698a95e776da8725a6256e02ed5d89d2f9b7bf03426cbe2c5103847ff44763" data-quoi="empreinte de Lifeograph">Copier l’empreinte</button><a class="bouton" href="essai.html#lifeograph">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/Notes%2C%20t%C3%A2ches%20et%20projets/Lifeograph/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-greenstone">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="185" style="--c1:#be2515;--c2:#fdfaf5"><a class="cristal-lien" href="../pages/logiciel-rednotebook.html"><span class="cristal-vue"><img src="../_site/miniatures/l-rednotebook.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">RedNotebook</span><span class="cristal-usage">Journal</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>25,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="185" aria-pressed="false" aria-label="RedNotebook dans la trousse">＋</button></article><article class="cristal" data-i="186" style="--c1:#6a91b3;--c2:#c9e4c9"><a class="cristal-lien" href="../pages/logiciel-silentnotes.html"><span class="cristal-vue"><img src="../_site/miniatures/l-silentnotes.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">SilentNotes</span><span class="cristal-usage">Prise de notes</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>156,1 Mo</small></span></a><button type="button" class="ajouter" data-trousse="186" aria-pressed="false" aria-label="SilentNotes dans la trousse">＋</button></article><article class="cristal" data-i="191" style="--c1:#baa09c;--c2:#fefdfc"><a class="cristal-lien" href="../pages/logiciel-todoist.html"><span class="cristal-vue"><img src="../_site/miniatures/l-todoist.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Todoist</span><span class="cristal-usage">Liste de tâches</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◈</i> Freemium</b><small>243,4 Mo</small></span></a><button type="button" class="ajouter" data-trousse="191" aria-pressed="false" aria-label="Todoist dans la trousse">＋</button></article><article class="cristal" data-i="188" style="--c1:#4766b3;--c2:#778fdb"><a class="cristal-lien" href="../pages/logiciel-standard-notes.html"><span class="cristal-vue"><img src="../_site/miniatures/l-standard-notes.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Standard Notes</span><span class="cristal-usage">Notes chiffrées</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◈</i> Freemium</b><small>123,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="188" aria-pressed="false" aria-label="Standard Notes dans la trousse">＋</button></article><article class="cristal" data-i="187" style="--c1:#dce7f0;--c2:#454746"><a class="cristal-lien" href="../pages/logiciel-sleek.html"><span class="cristal-vue"><img src="../_site/miniatures/l-sleek.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Sleek</span><span class="cristal-usage">Gestion de tâches</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>130,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="187" aria-pressed="false" aria-label="Sleek dans la trousse">＋</button></article><article class="cristal" data-i="183" style="--c1:#b5d8c5;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-paymo.html"><span class="cristal-vue"><img src="../_site/miniatures/l-paymo.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Paymo</span><span class="cristal-usage">Gestion de projet</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◈</i> Freemium</b><small>121,1 Mo</small></span></a><button type="button" class="ajouter" data-trousse="183" aria-pressed="false" aria-label="Paymo dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-joplin.html" rel="prev">← Joplin</a><a class="bouton" href="logiciel-paymo.html" rel="next">Paymo →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

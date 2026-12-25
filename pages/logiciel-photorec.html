@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="photorec">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoRec · Améthystème</title>
+<meta name="description" content="PhotoRec : Retrouver des photos et fichiers effacés. Open source, 27,4 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-recuperation-de-donnees.html">Récupération de données</a><span aria-hidden="true"> › </span><span aria-current="page">PhotoRec</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/R%C3%A9cup%C3%A9ration%20de%20donn%C3%A9es/PhotoRec/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de PhotoRec, en taille réelle"><img src="../Programmes/R%C3%A9cup%C3%A9ration%20de%20donn%C3%A9es/PhotoRec/Screenshot.png" data-secours="../_site/miniatures/l-photorec.jpg" alt="Site officiel de PhotoRec" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="PhotoRec"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">P</span><span class="l" style="--i:1">h</span><span class="l" style="--i:2">o</span><span class="l" style="--i:3">t</span><span class="l" style="--i:4">o</span><span class="l" style="--i:5">R</span><span class="l" style="--i:6">e</span><span class="l" style="--i:7">c</span></span></span></h1>
+  <p class="fiche-slogan">Retrouver des photos et fichiers effacés</p>
+  <p class="intro">PhotoRec récupère photos, vidéos et documents perdus sur un disque, une clé USB ou une carte mémoire. Il lit le support sans rien y écrire.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◆</i> Open source</b> Licence GNU GPL v2 ou ultérieure</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/R%C3%A9cup%C3%A9ration%20de%20donn%C3%A9es/PhotoRec/testdisk-7.2.win64.zip" download>Télécharger · 27,4 Mo</a><a class="bouton" href="https://www.cgsecurity.org/wiki/PhotoRec" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="208" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>Enregistrez les fichiers retrouvés sur un autre disque que celui à récupérer. L’archive est la même que celle de TestDisk et contient les deux outils.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Plus de 480 types de fichiers</li><li>Lecture seule du support</li><li>Cartes mémoire et clés USB</li><li>Version graphique QPhotoRec</li><li>Fonctionne même après formatage</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Gratuit et libre</li><li>Efficace sur les cartes photo</li><li>Sans installation</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Extrayez l’archive dans un dossier</li><li>Lancez qphotorec_win.exe en administrateur</li><li>Choisissez le support puis le type de système de fichiers</li><li>Désignez un dossier de sauvegarde sur un autre disque</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>testdisk-7.2.win64.zip</dd></div><div><dt>Version</dt><dd>7.2</dd></div><div><dt>Systèmes</dt><dd>Windows, macOS, Linux</dd></div><div><dt>Usage</dt><dd>Récupération de fichiers</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>e97e203ce77b6b1a3a37d01beccf069dc6c4632b579ffbb82ae739cdda229f38</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="e97e203ce77b6b1a3a37d01beccf069dc6c4632b579ffbb82ae739cdda229f38" data-quoi="empreinte de PhotoRec">Copier l’empreinte</button><a class="bouton" href="essai.html#photorec">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/R%C3%A9cup%C3%A9ration%20de%20donn%C3%A9es/PhotoRec/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-zrythm">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="206" style="--c1:#5169a5;--c2:#e7eeff"><a class="cristal-lien" href="../pages/logiciel-easeus-data-recovery.html"><span class="cristal-vue"><img src="../_site/miniatures/l-easeus-data-recovery.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">EaseUS Data Recovery</span><span class="cristal-usage">Récupération de données</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◈</i> Freemium</b><small>3,6 Mo</small></span></a><button type="button" class="ajouter" data-trousse="206" aria-pressed="false" aria-label="EaseUS Data Recovery dans la trousse">＋</button></article><article class="cristal" data-i="207" style="--c1:#3d73af;--c2:#f5f5f5"><a class="cristal-lien" href="../pages/logiciel-hetman-photo-recovery.html"><span class="cristal-vue"><img src="../_site/miniatures/l-hetman-photo-recovery.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Hetman Photo Recovery</span><span class="cristal-usage">Récupération de photos</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">⬖</i> Payant</b><small>75 Mo</small></span></a><button type="button" class="ajouter" data-trousse="207" aria-pressed="false" aria-label="Hetman Photo Recovery dans la trousse">＋</button></article><article class="cristal" data-i="209" style="--c1:#ffffff;--c2:#bfc9c1"><a class="cristal-lien" href="../pages/logiciel-testdisk.html"><span class="cristal-vue"><img src="../_site/miniatures/l-testdisk.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">TestDisk</span><span class="cristal-usage">Récupération de partitions</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>27,4 Mo</small></span></a><button type="button" class="ajouter" data-trousse="209" aria-pressed="false" aria-label="TestDisk dans la trousse">＋</button></article><article class="cristal" data-i="234" style="--c1:#ffffff;--c2:#313131"><a class="cristal-lien" href="../pages/logiciel-o-o-filebackup.html"><span class="cristal-vue"><img src="../_site/miniatures/l-o-o-filebackup.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">O&amp;O FileBackup</span><span class="cristal-usage">Sauvegarde</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>6,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="234" aria-pressed="false" aria-label="O&amp;O FileBackup dans la trousse">＋</button></article><article class="cristal" data-i="106" style="--c1:#cdcfd5;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-opencards.html"><span class="cristal-vue"><img src="../_site/miniatures/l-opencards.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">OpenCards</span><span class="cristal-usage">Cartes mémoire</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>20,4 Mo</small></span></a><button type="button" class="ajouter" data-trousse="106" aria-pressed="false" aria-label="OpenCards dans la trousse">＋</button></article><article class="cristal" data-i="274" style="--c1:#8ab9d3;--c2:#d0e2ed"><a class="cristal-lien" href="../pages/logiciel-wincatalog.html"><span class="cristal-vue"><img src="../_site/miniatures/l-wincatalog.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">WinCatalog</span><span class="cristal-usage">Catalogue de disques</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">⬖</i> Payant</b><small>89,4 Mo</small></span></a><button type="button" class="ajouter" data-trousse="274" aria-pressed="false" aria-label="WinCatalog dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-hetman-photo-recovery.html" rel="prev">← Hetman Photo Recovery</a><a class="bouton" href="logiciel-testdisk.html" rel="next">TestDisk →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

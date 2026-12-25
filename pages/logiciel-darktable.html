@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="darktable">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>darktable · Améthystème</title>
+<meta name="description" content="darktable : La chambre noire numérique et libre. Open source, 150,7 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-photo-et-images.html">Photo et images</a><span aria-hidden="true"> › </span><span aria-current="page">darktable</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/Photo%20et%20images/darktable/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de darktable, en taille réelle"><img src="../Programmes/Photo%20et%20images/darktable/Screenshot.png" data-secours="../_site/miniatures/l-darktable.jpg" alt="Site officiel de darktable" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="darktable"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">d</span><span class="l" style="--i:1">a</span><span class="l" style="--i:2">r</span><span class="l" style="--i:3">k</span><span class="l" style="--i:4">t</span><span class="l" style="--i:5">a</span><span class="l" style="--i:6">b</span><span class="l" style="--i:7">l</span><span class="l" style="--i:8">e</span></span></span></h1>
+  <p class="fiche-slogan">La chambre noire numérique et libre</p>
+  <p class="intro">darktable classe vos photos et développe les fichiers RAW sans toucher à l’original. Il couvre toute la chaîne, de l’import à l’export.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◆</i> Open source</b> Licence GNU GPL v3</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/Photo%20et%20images/darktable/darktable-5.8.0-win64.exe" download>Télécharger · 150,7 Mo</a><a class="bouton" href="https://www.darktable.org/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="195" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>La prise en main demande du temps : le manuel officiel est recommandé. Installateur non signé.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Table lumineuse et chambre noire</li><li>Traitement non destructif</li><li>Masques dessinés et paramétriques</li><li>Accélération graphique</li><li>Gestion des couleurs</li><li>Prise de vue connectée</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Niveau professionnel</li><li>Interface en français</li><li>Gratuit</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Cliquez sur « Télécharger » puis ouvrez le fichier.</li><li>Validez la demande d’autorisation de Windows.</li><li>Suivez l’assistant et lisez chaque écran.</li><li>Lancez le programme depuis le menu Démarrer.</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>darktable-5.8.0-win64.exe</dd></div><div><dt>Version</dt><dd>5.8.0</dd></div><div><dt>Systèmes</dt><dd>Windows, macOS, Linux</dd></div><div><dt>Usage</dt><dd>Développement RAW</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>0ae2931bd4b073a044d310b8d3e4b9499f772ab93b0c9b40fa7275ea6d0a5b89</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="0ae2931bd4b073a044d310b8d3e4b9499f772ab93b0c9b40fa7275ea6d0a5b89" data-quoi="empreinte de darktable">Copier l’empreinte</button><a class="bouton" href="essai.html#darktable">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/Photo%20et%20images/darktable/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-zrythm">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="204" style="--c1:#9c186a;--c2:#d5cd85"><a class="cristal-lien" href="../pages/logiciel-rawtherapee.html"><span class="cristal-vue"><img src="../_site/miniatures/l-rawtherapee.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">RawTherapee</span><span class="cristal-usage">Développement RAW</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>47,3 Mo</small></span></a><button type="button" class="ajouter" data-trousse="204" aria-pressed="false" aria-label="RawTherapee dans la trousse">＋</button></article><article class="cristal" data-i="200" style="--c1:#ffffff;--c2:#010101"><a class="cristal-lien" href="../pages/logiciel-lightzone.html"><span class="cristal-vue"><img src="../_site/miniatures/l-lightzone.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">LightZone</span><span class="cristal-usage">Retouche photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>56,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="200" aria-pressed="false" aria-label="LightZone dans la trousse">＋</button></article><article class="cristal" data-i="193" style="--c1:#0f172a;--c2:#2a384e"><a class="cristal-lien" href="../pages/logiciel-chasys-draw-ies.html"><span class="cristal-vue"><img src="../_site/miniatures/l-chasys-draw-ies.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Chasys Draw IES</span><span class="cristal-usage">Éditeur photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>49,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="193" aria-pressed="false" aria-label="Chasys Draw IES dans la trousse">＋</button></article><article class="cristal" data-i="197" style="--c1:#52687d;--c2:#304855"><a class="cristal-lien" href="../pages/logiciel-gimp.html"><span class="cristal-vue"><img src="../_site/miniatures/l-gimp.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">GIMP</span><span class="cristal-usage">Éditeur photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>185,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="197" aria-pressed="false" aria-label="GIMP dans la trousse">＋</button></article><article class="cristal" data-i="205" style="--c1:#925952;--c2:#302830"><a class="cristal-lien" href="../pages/logiciel-xnview-mp.html"><span class="cristal-vue"><img src="../_site/miniatures/l-xnview-mp.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">XnView MP</span><span class="cristal-usage">Visionneuse photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>76,1 Mo</small></span></a><button type="button" class="ajouter" data-trousse="205" aria-pressed="false" aria-label="XnView MP dans la trousse">＋</button></article><article class="cristal" data-i="202" style="--c1:#7c7c7c;--c2:#ffffff"><a class="cristal-lien" href="../pages/logiciel-photofiltre.html"><span class="cristal-vue"><img src="../_site/miniatures/l-photofiltre.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">PhotoFiltre</span><span class="cristal-usage">Retouche photo</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◇</i> Gratuit</b><small>18,1 Mo</small></span></a><button type="button" class="ajouter" data-trousse="202" aria-pressed="false" aria-label="PhotoFiltre dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-converseen.html" rel="prev">← Converseen</a><a class="bouton" href="logiciel-fotosketcher.html" rel="next">FotoSketcher →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

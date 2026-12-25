@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="vpaint">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPaint · Améthystème</title>
+<meta name="description" content="VPaint : Un prototype de dessin vectoriel issu de la recherche. Open source, 24,8 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-animation-3d-et-plans.html">Animation, 3D et plans</a><span aria-hidden="true"> › </span><span aria-current="page">VPaint</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/Animation%2C%203D%20et%20plans/VPaint/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de VPaint, en taille réelle"><img src="../Programmes/Animation%2C%203D%20et%20plans/VPaint/Screenshot.png" data-secours="../_site/miniatures/l-vpaint.jpg" alt="Site officiel de VPaint" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="VPaint"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">V</span><span class="l" style="--i:1">P</span><span class="l" style="--i:2">a</span><span class="l" style="--i:3">i</span><span class="l" style="--i:4">n</span><span class="l" style="--i:5">t</span></span></span></h1>
+  <p class="fiche-slogan">Un prototype de dessin vectoriel issu de la recherche</p>
+  <p class="intro">VPaint explore une nouvelle façon de dessiner et d’animer en vectoriel. Les traits partagent leurs extrémités, ce qui simplifie le remplissage et l’interpolation.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◆</i> Open source</b> Licence Apache 2.0</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/Animation%2C%203D%20et%20plans/VPaint/VPaint.1.7.Setup.msi" download>Télécharger · 24,8 Mo</a><a class="bouton" href="https://www.vpaint.org/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="10" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>Logiciel expérimental, sans évolution récente. Installateur non signé.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Dessin vectoriel à main levée</li><li>Remplissage entre les traits</li><li>Interpolation automatique</li><li>Papier pelure</li><li>Export SVG et PNG</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Approche originale</li><li>Gratuit</li><li>Issu de travaux universitaires</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Cliquez sur « Télécharger » puis ouvrez le fichier MSI.</li><li>Suivez l’assistant Windows Installer.</li><li>Validez la demande d’autorisation.</li><li>Lancez le programme depuis le menu Démarrer.</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>VPaint.1.7.Setup.msi</dd></div><div><dt>Version</dt><dd>1.7 (bêta)</dd></div><div><dt>Systèmes</dt><dd>Windows, macOS, Linux</dd></div><div><dt>Usage</dt><dd>Dessin et animation vectoriels</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>ceb72dee82b24a1f2c006747ca6cb08805544c84cb68b5c51ae8f0d69645b5b4</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="ceb72dee82b24a1f2c006747ca6cb08805544c84cb68b5c51ae8f0d69645b5b4" data-quoi="empreinte de VPaint">Copier l’empreinte</button><a class="bouton" href="essai.html#vpaint">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/Animation%2C%203D%20et%20plans/VPaint/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-officesuite">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="8" style="--c1:#0058b9;--c2:#9bb9dc"><a class="cristal-lien" href="../pages/logiciel-pencil2d.html"><span class="cristal-vue"><img src="../_site/miniatures/l-pencil2d.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Pencil2D</span><span class="cristal-usage">Animation 2D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>72,2 Mo</small></span></a><button type="button" class="ajouter" data-trousse="8" aria-pressed="false" aria-label="Pencil2D dans la trousse">＋</button></article><article class="cristal" data-i="6" style="--c1:#bda47e;--c2:#c9d2b7"><a class="cristal-lien" href="../pages/logiciel-opentoonz.html"><span class="cristal-vue"><img src="../_site/miniatures/l-opentoonz.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">OpenToonz</span><span class="cristal-usage">Animation 2D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>59,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="6" aria-pressed="false" aria-label="OpenToonz dans la trousse">＋</button></article><article class="cristal" data-i="4" style="--c1:#3e5ba6;--c2:#758cbb"><a class="cristal-lien" href="../pages/logiciel-glaxnimate.html"><span class="cristal-vue"><img src="../_site/miniatures/l-glaxnimate.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Glaxnimate</span><span class="cristal-usage">Animation 2D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>109,6 Mo</small></span></a><button type="button" class="ajouter" data-trousse="4" aria-pressed="false" aria-label="Glaxnimate dans la trousse">＋</button></article><article class="cristal" data-i="2" style="--c1:#b8f2e0;--c2:#b8f2e0"><a class="cristal-lien" href="../pages/logiciel-enve.html"><span class="cristal-vue"><img src="../_site/miniatures/l-enve.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Enve</span><span class="cristal-usage">Animation 2D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>84,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="2" aria-pressed="false" aria-label="Enve dans la trousse">＋</button></article><article class="cristal" data-i="5" style="--c1:#a2cf6f;--c2:#527927"><a class="cristal-lien" href="../pages/logiciel-librecad.html"><span class="cristal-vue"><img src="../_site/miniatures/l-librecad.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">LibreCAD</span><span class="cristal-usage">Dessin technique 2D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>84,6 Mo</small></span></a><button type="button" class="ajouter" data-trousse="5" aria-pressed="false" aria-label="LibreCAD dans la trousse">＋</button></article><article class="cristal" data-i="9" style="--c1:#646ac0;--c2:#88b6dc"><a class="cristal-lien" href="../pages/logiciel-storyboarder.html"><span class="cristal-vue"><img src="../_site/miniatures/l-storyboarder.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Storyboarder</span><span class="cristal-usage">Scénarimage</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>125,3 Mo</small></span></a><button type="button" class="ajouter" data-trousse="9" aria-pressed="false" aria-label="Storyboarder dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-storyboarder.html" rel="prev">← Storyboarder</a><a class="bouton" href="logiciel-blender.html" rel="next">Blender →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>

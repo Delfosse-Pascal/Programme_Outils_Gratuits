@@ -1,0 +1,21 @@
+{
+ "id": "Programme_Outils_Gratuits",
+ "titre": "Améthystème · 283 logiciels en 26 géodes",
+ "date": "2026-12-25",
+ "palette": "geode",
+ "medias": 296,
+ "types": [
+  "logiciel",
+  "image",
+  "musique"
+ ],
+ "apercu": "_site/apercu.jpg",
+ "curseur": {
+  "forme": "goniomètre de cristallographe : rapporteur en demi-cercle gradué de 46 px et deux bras, fixe et léger, sans plaque ni miroir",
+  "centre": "pivot exact des deux bras : disque quartz de 5 px à double liseré roche et quartz, sur le point visé",
+  "couleur": "les deux bras prennent les deux premières couleurs de la capture survolée ; au repos, améthyste claire et quartz",
+  "trainee": "dispersion de prisme : trois rubans fins, violet, citrine et rose, qui s'écartent quand la souris accélère et se referment au repos (canvas)",
+  "survol": "les bras s'ouvrent d'un angle qui mesure le poids du fichier (de 20° à 160°), quatre coins taillés en biseau se ferment sur la carte + étiquette « nom, catégorie, licence, poids »",
+  "clic": "clivage : six cristaux poussent en étoile autour du pivot puis se brisent en 8 à 14 éclats triangulaires"
+ }
+}

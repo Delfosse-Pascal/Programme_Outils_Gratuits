@@ -1,0 +1,13 @@
+/* L'essai de pureté */
+.essai-pierre { position: relative; display: grid; justify-items: center; }
+.essai-depot { position: relative; display: grid; place-items: center; width: min(440px, 86vw); cursor: pointer; color: #f5edfb; }
+.essai-depot > * { grid-area: 1 / 1; } .essai-depot canvas { width: 100%; height: auto; transition: scale .4s var(--ressort); } .essai-depot:hover canvas, .essai-depot.dessus canvas { scale: 1.04; }
+.essai-invite { display: grid; gap: .15rem; justify-items: center; padding: .7rem 1.3rem; text-align: center; color: #f5edfb; background: #17151a; border: 1px solid #d9a6ff; border-radius: 12px; font-family: var(--ui); } html.cap-coin .essai-invite { corner-shape: bevel; } .essai-invite b { font-size: 1.12rem; } .essai-invite small { font-size: .95rem; }
+.essai-depot.dessus .essai-invite { color: #17151a; background: #ffce6b; border-color: #ffce6b; } .essai-depot.remplie .essai-invite { align-self: end; margin-bottom: .4rem; }
+#essai-fichier { position: absolute; width: 1px; height: 1px; opacity: 0; } .essai-pierre:has(#essai-fichier:focus-visible) .essai-invite { outline: 3px solid #ffce6b; outline-offset: 4px; }
+.essai-attendu { max-width: 60ch; margin: 1rem 0 0; } .essai-attendu code { overflow-wrap: anywhere; }
+.essai-liste { display: grid; gap: 1.1rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
+.essai-ligne { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 1.1rem; padding: 1.1rem 1.3rem; color: var(--texte); background: var(--fond2); border: 1px solid var(--bordure); border-radius: 18px; } html.cap-coin .essai-ligne { corner-shape: bevel; }
+.essai-signe { display: grid; place-items: center; width: 58px; height: 58px; color: #17151a; background: #cfc6d8; border-radius: 16px; font: 700 1.6rem/1 var(--ui); } html.cap-coin .essai-signe { corner-shape: bevel; } .intact .essai-signe { background: #d9a6ff; } .autre .essai-signe { background: #ffce6b; } .different .essai-signe { background: #ff8a7a; }
+.essai-ligne h3 { margin: 0 0 .3rem; font: 600 1.2rem/1.25 var(--titre); overflow-wrap: anywhere; } html body main .essai-ligne :is(p, a) { font-family: var(--ui); } .essai-ligne p { margin: 0 0 .4rem; max-width: 70ch; } .essai-ligne progress { width: 100%; max-width: 420px; accent-color: var(--accent1); } .essai-details { font-size: .95rem; } .essai-details .sha { font-size: .84rem; overflow-wrap: anywhere; }
+@media (max-width: 620px) { .essai-ligne { grid-template-columns: 1fr; } }

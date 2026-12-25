@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="logiciel" data-logiciel="blender">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blender · Améthystème</title>
+<meta name="description" content="Blender : La création 3D de bout en bout. Open source, 383,6 Mo.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<link rel="stylesheet" href="../_site/pieces.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-logiciel">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Calligraphie</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un logiciel au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les logiciels en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="geode-animation-3d-et-plans.html">Animation, 3D et plans</a><span aria-hidden="true"> › </span><span aria-current="page">Blender</span></nav>
+<div class="fiche-corps soir" id="zone-mur">
+<a class="fiche-vue" id="zone-toile" data-origine href="../Programmes/Animation%2C%203D%20et%20plans/Blender/Screenshot.png" target="_blank" rel="noopener" aria-label="Capture du site officiel de Blender, en taille réelle"><img src="../Programmes/Animation%2C%203D%20et%20plans/Blender/Screenshot.png" data-secours="../_site/miniatures/l-blender.jpg" alt="Site officiel de Blender" width="1366" height="850" fetchpriority="high" decoding="async"><small class="fiche-legende">Le site officiel, photographié pour la fiche</small></a>
+<section class="fiche-texte" aria-labelledby="titre-logiciel">
+  <h1 id="titre-logiciel" class="titre-cinetique" aria-label="Blender"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0">B</span><span class="l" style="--i:1">l</span><span class="l" style="--i:2">e</span><span class="l" style="--i:3">n</span><span class="l" style="--i:4">d</span><span class="l" style="--i:5">e</span><span class="l" style="--i:6">r</span></span></span></h1>
+  <p class="fiche-slogan">La création 3D de bout en bout</p>
+  <p class="intro">Blender couvre la modélisation, la sculpture, l’animation, le rendu et le montage vidéo. Il est utilisé aussi bien par des amateurs que par des studios.</p>
+  <p class="fiche-licence"><b class="licence"><i aria-hidden="true">◆</i> Open source</b> Licence GNU GPL</p>
+  <div class="actions"><a class="bouton bouton-plein" data-origine data-fichier href="../Programmes/Animation%2C%203D%20et%20plans/Blender/blender-5.3.1-windows-x64.msi" download>Télécharger · 383,6 Mo</a><a class="bouton" href="https://www.blender.org/" target="_blank" rel="noopener">Site officiel ↗</a><button type="button" class="bouton" data-trousse="0" aria-pressed="false">＋ Mettre dans la trousse</button></div>
+  <p class="fiche-absent" hidden>Cette copie du site ne contient pas les programmes : passez par le site officiel.</p>
+</section>
+</div>
+<aside class="fiche-note" aria-labelledby="t-note"><h2 id="t-note">À savoir avant d’installer</h2><p>Le site bloque les visites automatisées : la capture montre le manuel officiel de Blender. Le fichier vient du serveur officiel download.blender.org.</p></aside>
+<div class="fiche-listes"><section aria-labelledby="t-fait"><h2 id="t-fait">Ce qu’il fait</h2><ul><li>Modélisation et sculpture</li><li>Animation et squelettes</li><li>Rendu Cycles et EEVEE</li><li>Simulation</li><li>Montage vidéo</li><li>Scripts Python</li></ul></section><section aria-labelledby="t-forts"><h2 id="t-forts">Ses points forts</h2><ul><li>Suite complète et gratuite</li><li>Grande communauté</li><li>Interface en français</li></ul></section><section aria-labelledby="t-installer"><h2 id="t-installer">L’installer</h2><ol><li>Cliquez sur « Télécharger » puis ouvrez le fichier MSI.</li><li>Suivez l’assistant Windows Installer.</li><li>Validez la demande d’autorisation.</li><li>Lancez le programme depuis le menu Démarrer.</li></ol></section></div>
+<section class="fiche-fichier" aria-labelledby="t-fichier"><h2 id="t-fichier" class="titre-section">Le fichier</h2>
+  <dl class="fiche-faits"><div><dt>Nom</dt><dd>blender-5.3.1-windows-x64.msi</dd></div><div><dt>Version</dt><dd>5.3.1</dd></div><div><dt>Systèmes</dt><dd>Windows, macOS, Linux</dd></div><div><dt>Usage</dt><dd>Modélisation 3D</dd></div><div class="large"><dt>Empreinte SHA-256</dt><dd><code>7fee8f729b655c758097c70800d0e9c582f7308b6c619647d1cf0bfbe423e8b0</code></dd></div></dl>
+  <div class="actions"><button type="button" class="bouton" data-copier="7fee8f729b655c758097c70800d0e9c582f7308b6c619647d1cf0bfbe423e8b0" data-quoi="empreinte de Blender">Copier l’empreinte</button><a class="bouton" href="essai.html#blender">Vérifier ce fichier</a><a class="bouton" data-origine href="../Programmes/Animation%2C%203D%20et%20plans/Blender/index.html">Fiche d’origine</a><button type="button" class="bouton" data-adopter="logiciel-officesuite">◐ En faire mon thème</button></div>
+</section>
+<section class="cousins" aria-labelledby="t-cousins"><h2 id="t-cousins" class="titre-section">Dans la même veine</h2><div class="mur"><article class="cristal" data-i="1" style="--c1:#562435;--c2:#ab8d98"><a class="cristal-lien" href="../pages/logiciel-brl-cad.html"><span class="cristal-vue"><img src="../_site/miniatures/l-brl-cad.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">BRL-CAD</span><span class="cristal-usage">Modélisation 3D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>106 Mo</small></span></a><button type="button" class="ajouter" data-trousse="1" aria-pressed="false" aria-label="BRL-CAD dans la trousse">＋</button></article><article class="cristal" data-i="3" style="--c1:#67769f;--c2:#c8d7e6"><a class="cristal-lien" href="../pages/logiciel-freecad.html"><span class="cristal-vue"><img src="../_site/miniatures/l-freecad.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">FreeCAD</span><span class="cristal-usage">Modélisation 3D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>451,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="3" aria-pressed="false" aria-label="FreeCAD dans la trousse">＋</button></article><article class="cristal" data-i="6" style="--c1:#bda47e;--c2:#c9d2b7"><a class="cristal-lien" href="../pages/logiciel-opentoonz.html"><span class="cristal-vue"><img src="../_site/miniatures/l-opentoonz.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">OpenToonz</span><span class="cristal-usage">Animation 2D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>59,8 Mo</small></span></a><button type="button" class="ajouter" data-trousse="6" aria-pressed="false" aria-label="OpenToonz dans la trousse">＋</button></article><article class="cristal" data-i="4" style="--c1:#3e5ba6;--c2:#758cbb"><a class="cristal-lien" href="../pages/logiciel-glaxnimate.html"><span class="cristal-vue"><img src="../_site/miniatures/l-glaxnimate.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Glaxnimate</span><span class="cristal-usage">Animation 2D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>109,6 Mo</small></span></a><button type="button" class="ajouter" data-trousse="4" aria-pressed="false" aria-label="Glaxnimate dans la trousse">＋</button></article><article class="cristal" data-i="2" style="--c1:#b8f2e0;--c2:#b8f2e0"><a class="cristal-lien" href="../pages/logiciel-enve.html"><span class="cristal-vue"><img src="../_site/miniatures/l-enve.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Enve</span><span class="cristal-usage">Animation 2D</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>84,5 Mo</small></span></a><button type="button" class="ajouter" data-trousse="2" aria-pressed="false" aria-label="Enve dans la trousse">＋</button></article><article class="cristal" data-i="9" style="--c1:#646ac0;--c2:#88b6dc"><a class="cristal-lien" href="../pages/logiciel-storyboarder.html"><span class="cristal-vue"><img src="../_site/miniatures/l-storyboarder.jpg" alt="" width="480" height="299" loading="lazy" decoding="async"></span><span class="cristal-nom">Storyboarder</span><span class="cristal-usage">Scénarimage</span><span class="cristal-meta"><b class="licence"><i aria-hidden="true">◆</i> Open source</b><small>125,3 Mo</small></span></a><button type="button" class="ajouter" data-trousse="9" aria-pressed="false" aria-label="Storyboarder dans la trousse">＋</button></article></div></section>
+<nav class="voisins" aria-label="Logiciels voisins dans la catégorie"><a class="bouton" href="logiciel-vpaint.html" rel="prev">← VPaint</a><a class="bouton" href="logiciel-brl-cad.html" rel="next">BRL-CAD →</a></nav>
+</main>
+<footer class="ruban" aria-label="Tous les logiciels"></footer>
+</body>
+</html>
