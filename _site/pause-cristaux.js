@@ -15,7 +15,8 @@ function planter() { // place et taille de chaque cristal, du fond vers l'avant
     var s = S.tous[i], fond = 1 - k / S.N, x = (h(i, 2) * 1.06 - 0.03) * L, pied = H * (1.02 - fond * 0.10), bord = 1 - x / L, haut = H * (0.10 + 0.52 * s.grandeur * (0.45 + 0.55 * h(i, 3)) + 0.30 * bord * bord * h(i, 4)) * (0.72 + 0.4 * fond), a = (x / L - 0.32) * 0.5 + (h(i, 5) - 0.5) * 0.34;
     var bout = x + Math.sin(a) * haut; if (bout > gauche || x > gauche) haut = Math.min(haut, Math.max(H * 0.05, (pied - bas) / Math.cos(a))); // la place de l'heure reste libre
     var t = S.hexRgb(S.lumineux(s.c1)).map(function (v, j) { return v * 0.5 + c[k % 3][j] * 0.5; }), o = [18, 15, 23], n = 0.30 + 0.62 * (1 - fond);
-    return { x: x, y: pied, l: haut, w: Math.max(4, Math.min(L, H * 1.4) * (0.007 + 0.017 * s.grandeur) * (0.8 + 0.5 * (1 - fond))), sx: Math.sin(a), cx: Math.cos(a), b: s.cat % 16, debut: h(i, 6) * POUSSE * 0.62, f: [mel(o, t, n * 0.42), mel(o, t, n * 0.78), mel(o, t.map(function (v) { return v + (255 - v) * 0.35; }), n)], p: h(i, 7) * 6.28 };
+    var z = Math.max(0, (H + 12 - pied) / Math.cos(a)); // le pied est sous le bord de l'écran : rien ne pousse en l'air
+    return { x: x - Math.sin(a) * z, y: pied + Math.cos(a) * z, l: haut + z, w: Math.max(4, Math.min(L, H * 1.4) * (0.007 + 0.017 * s.grandeur) * (0.8 + 0.5 * (1 - fond))), sx: Math.sin(a), cx: Math.cos(a), b: s.cat % 16, debut: h(i, 6) * POUSSE * 0.62, f: [mel(o, t, n * 0.42), mel(o, t, n * 0.78), mel(o, t.map(function (v) { return v + (255 - v) * 0.35; }), n)], p: h(i, 7) * 6.28 };
   });
 }
 function prisme(k, l, eclat) {
