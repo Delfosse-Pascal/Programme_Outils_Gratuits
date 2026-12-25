@@ -38,11 +38,27 @@ Les 283 empreintes SHA-256 ont été relues et correspondent aux fiches. Cela pr
 
 Sept boutons toujours visibles : **Accueil**, **Calligraphie** (police du texte), **Thèmes**, **Musique**, **Console**, **Hasard** et **Spectacle**. Le thème de départ est *Géode*. Le thème, la clarté et la police sont retenus d'une page à l'autre.
 
-La console s'ouvre avec `Ctrl` + `K` ou `/`. Elle trouve un logiciel, une catégorie ou une musique, même mal tapés, et comprend des commandes : `nuit`, `jour`, `auto`, `thème ocean`, `hasard`, `spectacle`, `catégories`, `mur`, `essai`, `trousse`, `écoute`, `veille`, `son`, `caméléon`, `mes sites`.
+La console s'ouvre avec `Ctrl` + `K` ou `/`. Elle trouve un logiciel, une catégorie ou une musique, même mal tapés, et comprend des commandes : `nuit`, `jour`, `auto`, `thème ocean`, `hasard`, `spectacle`, `catégories`, `mur`, `essai`, `trousse`, `écoute`, `pause`, `son`, `caméléon`, `mes sites`.
+
+## L'écran de pause
+
+Sans action pendant 75 secondes sur l'accueil, 3 minutes sur les autres pages, un écran de pause apparaît. Il donne toujours **l'heure et la date**. Le premier geste le referme, et la page revient telle qu'elle était. Il ne vient jamais pendant une saisie, une fenêtre ouverte ou une vérification de fichier.
+
+Il y en a cinq, tirés au hasard : tous passent avant que l'un d'eux revienne. Une longue pause en change toutes les 5 minutes.
+
+| Commande de la console | Ce qu'on voit |
+|---|---|
+| `pause géode` | la grande géode tourne et s'éclaire, une catégorie après l'autre |
+| `pause stèle` | un burin regrave l'heure dans la pierre à chaque minute |
+| `pause cristaux` | un cristal pousse pour chaque logiciel, haut comme son fichier est lourd |
+| `pause noms` | les noms des logiciels défilent en très grandes lettres |
+| `pause musée` | un logiciel par minute est exposé dans un cadre ; l'heure est sur le cartel |
+
+`pause` en montre un au hasard. `pause non` empêche l'écran de venir tout seul, `pause oui` le remet.
 
 ## Navigateur
 
-Le site est fait pour Chrome ou Edge récents. Une capacité absente a un repli : sans WebGL2, la géode devient une liste de catégories et l'agate un halo de couleurs. Avec « réduire les animations », rien ne démarre seul. Les menus et l'icône viennent de fichiers distants ; hors ligne, un menu réduit écrit dans la page remplace le menu distant, et l'icône manque.
+Le site est fait pour Chrome ou Edge récents. Une capacité absente a un repli : sans WebGL2, la géode devient une liste de catégories et l'agate un halo de couleurs. Avec « réduire les animations », rien ne démarre seul et l'écran de pause reste immobile. Les menus et l'icône viennent de fichiers distants ; hors ligne, un menu réduit écrit dans la page remplace le menu distant, et l'icône manque.
 
 ## Les fichiers
 
@@ -56,6 +72,7 @@ Le site est fait pour Chrome ou Edge récents. Une capacité absente a un repli 
 | `_site/site.js`, `site.css`, `effets.js`, `pieces.css` | le socle : menus, curseur, console, thèmes, accueil |
 | `_site/lumiere.js` | l'agate et la lumière (WebGL2) |
 | `_site/geode.js`, `essai.js`, `trousse.js` | les trois salles propres à ce site |
+| `_site/pause-*.js` | les cinq écrans de pause, chargés seulement quand ils apparaissent |
 | `_site/univers.md` | l'univers graphique du site |
 
 ## Refaire les pages

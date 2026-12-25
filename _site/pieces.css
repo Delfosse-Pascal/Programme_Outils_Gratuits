@@ -1,4 +1,4 @@
-/* Améthystème, pièces : cristaux du mur, trousse, salle d'écoute, cristal du jour, spectacle, allumage, veille */
+/* Améthystème, pièces : cristaux du mur, trousse, salle d'écoute, cristal du jour, spectacle, allumage, écran de pause */
 
 /* 1. Le cristal (une carte) : la capture sertie, le nom, la licence au signe et au mot */
 .cristal { position: relative; min-width: 0; color: var(--texte); }
@@ -62,8 +62,18 @@ html body .spectacle :focus-visible { outline-color: #f5edfb !important; box-sha
 @keyframes al-gauche { 0% { translate: 0 0; } 45% { translate: -5vw 0; } to { translate: -62vw 0; } } @keyframes al-droite { 0% { translate: 0 0; } 45% { translate: 5vw 0; } to { translate: 62vw 0; } }
 #allumage p { position: relative; margin: 0; translate: 0 30vh; padding: 4px 14px; white-space: nowrap; font: 700 1.2rem var(--ui); color: #f5edfb; background: #17151a; border-radius: 4px; }
 
-/* 6. Veille : tout s'efface, la grande géode tourne seule et donne l'heure */
-html.veille :is(.dock, nav, header.ancre-menu, .ruban, main > :not(.hero), .hero-texte, #trousse-badge) { opacity: 0; transition: opacity 1.2s; } html.veille #calque-curseur { display: none; } html.veille { overflow: hidden; }
+/* 6. Écran de pause : le calque, l'heure et la date. Chaque décor est dans pause-<nom>.js ; --encre et --toile vont toujours ensemble */
+html.veille { overflow: hidden; } html.veille #calque-curseur { display: none; }
+html.geode-pleine :is(.dock, nav, header.ancre-menu, .ruban, main > :not(.hero), .hero-texte, #trousse-badge) { opacity: 0; }
+#pause { --encre: #f5edfb; --toile: #17151a; position: fixed; inset: 0; z-index: 2147482000; overflow: clip; cursor: none !important; color: var(--encre) !important; background: var(--toile) !important; font-family: var(--titre); animation: ps-entre .5s both; } #pause * { cursor: none !important; }
+@keyframes ps-entre { from { opacity: 0; } }
+.ps-decor { position: absolute; inset: 0; overflow: clip; isolation: isolate; }
+#pause .ps-horloge { position: absolute; inset: 0; z-index: 1; display: grid; place-content: center; justify-items: center; gap: .6vw; max-width: none; margin: 0; padding: 0; text-align: center; color: var(--encre) !important; translate: var(--dx, 0) var(--dy, 0); transition: translate 3s ease-in-out; }
+#pause :is(.ps-heure, .ps-date) { position: relative; display: block; color: var(--encre) !important; font-variant-numeric: tabular-nums; }
+#pause .ps-heure { font: 600 clamp(3.5rem, 21vw, 24rem)/.92 var(--titre); font-stretch: 75%; letter-spacing: -.02em; white-space: nowrap; }
+#pause .ps-date { font: 600 clamp(1.3rem, 3.4vw, 3.6rem)/1.15 var(--titre); font-stretch: 82%; }
+html.effets-reduits #pause, html.effets-reduits #pause *, html.effets-reduits #pause *::after { animation: none !important; transition: none !important; }
+@media (forced-colors: active) { #pause, #pause .ps-horloge, #pause :is(.ps-heure, .ps-date) { color: CanvasText !important; background: Canvas !important; } .ps-decor { display: none; } }
 
 /* 7. Petits écrans */
 @media (max-width: 900px) { .sp-legende { max-width: calc(100vw - 48px); } .sp-commandes { left: 24px; right: 24px; bottom: auto; top: 24px; } .sp-vue { width: 92vw; top: 46%; } }

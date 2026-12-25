@@ -66,6 +66,7 @@ MODULES = {
     "narration": False, "atelier": False, "capteurs": False, "ia_locale": False, "hud": False, "inclinaison": False, "synesthesie": False,
 }
 NB_GRAINES = 8
+PAUSE = {"accueil": 75, "pages": 180}   # secondes sans action avant l'écran de pause ; plus long là où on lit
 
 
 # ------------------------------------------------------------------------------------------------ nombres et mots
@@ -807,6 +808,7 @@ window.LICENCES = {j([[x[0], s, x[1]] for x, s in zip(LICENCES, SIGNES)])};
 window.SYSTEMES = {j(SYSTEMES)};
 window.MUSIQUES = {j(musiques)};
 window.MODULES = {j(MODULES)};
+window.PAUSE = {j(PAUSE)};
 """
     ecrire(os.path.join(SITE, "donnees.js"), js)
     ecrire(os.path.join(SITE, "empreintes.js"), f"/* Généré par generer.py : version, fichier, empreinte SHA-256, site officiel, dossier ; même ordre que LOGICIELS. Chargé par l'essai et la trousse seulement. */\nwindow.EMPREINTES = {j([[m['version'], m['fichier'], m['sha'], m['site'], m['rel']] for m in M])};\n")
@@ -879,6 +881,32 @@ CURSEUR = {
     "survol": "les bras s'ouvrent d'un angle qui mesure le poids du fichier (de 20° à 160°), quatre coins taillés en biseau se ferment sur la carte + étiquette « nom, catégorie, licence, poids »",
     "clic": "clivage : six cristaux poussent en étoile autour du pivot puis se brisent en 8 à 14 éclats triangulaires",
 }
+
+
+PAUSES = [dict(zip(("nom", "famille", "scene", "matiere", "mouvement", "horloge", "effet", "contenu"), x)) for x in (
+    ("géode", "orbite", "la grande géode ouverte, seule dans le noir", "agate et améthyste en WebGL2", "rotation lente, thèmes qui défilent toutes les 9 s", "centrée au pied de la pierre", "une catégorie s'éclaire à la fois ; vibre avec la musique", "283 cristaux, longs selon le poids du fichier"),
+    ("stèle", "écriture", "une dalle de roche brute, plein écran", "roche en relief (filtre SVG), or et quartz", "un burin frappe et avance ; une lampe passe", "très grande, à gauche, regravée en or chaque minute", "éclats de pierre qui tombent", "les noms des 26 catégories gravés au bas"),
+    ("cristaux", "croissance", "une druse vue de côté, qui monte du bas de l'écran", "prismes à facettes en canvas 2D", "pousse pendant plus de trois minutes", "fine et large, en haut à droite, jamais recouverte", "arêtes qui scintillent ; hauteur qui suit la musique", "un cristal par logiciel, à la couleur de sa capture"),
+    ("noms", "typographie", "une affiche faite seulement de lettres", "aplats aux couleurs du thème, clair ou sombre", "quatre rangées qui filent en sens contraires", "bandeau plein en couleurs inversées, qui se déplie chaque minute", "aucun ornement", "les noms des logiciels, mélangés à chaque fois"),
+    ("musée", "carte postale", "une salle de musée : mur, parquet, projecteur, cadre doré", "dorure, plâtre et bois en CSS", "l'œuvre change chaque minute, des visiteurs passent", "sur le cartel, à côté du cadre", "ombres et halo du projecteur", "la capture d'un logiciel, son nom, son usage et sa catégorie"),
+)]
+
+
+def inscrire_pauses():
+    """Registre commun des écrans de pause : aucun site ne reprend celui d'un autre."""
+    reg = os.path.join(BIBLIO, "pauses.json")
+    r = {"pauses": []}
+    if os.path.isfile(reg):
+        with open(reg, encoding="utf-8") as f:
+            r = json.load(f)
+    autres = [p for p in r["pauses"] if p["site"] != ID]
+    for a in autres:
+        for s in a["styles"]:
+            for p in PAUSES:
+                assert sum(s.get(k) == p[k] for k in ("scene", "mouvement", "horloge")) == 0, f"écran « {p['nom']} » déjà vu sur {a['site']}"
+    r["pauses"] = autres + [{"site": ID, "date": AUJOURDHUI, "univers": "Améthystème : une bibliothèque de pierre (2086)", "styles": PAUSES}]
+    ecrire(reg, json.dumps(r, ensure_ascii=False, indent=1))
+    print(f"Écrans de pause inscrits dans pauses.json ({len(PAUSES)} styles, {len(r['pauses'])} site(s)).")
 
 
 def inscrire():
@@ -956,6 +984,7 @@ def main():
     print("Contraste : 0 échec")
     if "--sans-inscription" not in sys.argv:
         inscrire()
+        inscrire_pauses()
         apercu()
         a = os.path.join(BIBLIO, "actualiser_sites.py")
         if os.path.isfile(a):

@@ -25,8 +25,8 @@ if (mq("(forced-colors: active)") || (window.CAPACITES && !CAPACITES.webgl2)) re
 z.innerHTML = '<div class="gd-haut"><div class="filtres" role="group" aria-label="Rangement des cristaux">' + RANGS.map(function (r, k) { return '<button type="button" class="filtre" data-r="' + r[0] + '" aria-pressed="' + !k + '">' + r[1] + "</button>"; }).join("") + "</div></div>" +
   '<canvas tabindex="0" role="application" aria-label="La grande géode, ' + N + ' cristaux. Flèches : passer d’un logiciel à l’autre. Entrée : ouvrir sa fiche." aria-describedby="gd-dit"></canvas>' +
   '<div class="gd-bas"><label class="champ">Éclairer <select id="gd-cat"><option value="-1">toute la géode</option>' + CATS.map(function (c) { return '<option value="' + c.k + '">' + S.esc(c.titre) + "</option>"; }).join("") + '</select></label><button type="button" class="mini" id="gd-pause" aria-pressed="false">❚❚ Arrêter la rotation</button></div>' +
-  '<p class="gd-fiche"><b></b><span></span><a class="bouton">Ouvrir</a></p><p id="gd-dit" class="visuellement-cache" aria-live="polite"></p><div class="gd-heure" aria-hidden="true"></div>';
-var cv = z.querySelector("canvas"), fiche = z.querySelector(".gd-fiche"), lien = fiche.querySelector("a"), dit = z.querySelector("#gd-dit"), heure = z.querySelector(".gd-heure"), pause = z.querySelector("#gd-pause"), choix = z.querySelector("#gd-cat"), gl = null;
+  '<p class="gd-fiche"><b></b><span></span><a class="bouton">Ouvrir</a></p><p id="gd-dit" class="visuellement-cache" aria-live="polite"></p>';
+var cv = z.querySelector("canvas"), fiche = z.querySelector(".gd-fiche"), lien = fiche.querySelector("a"), dit = z.querySelector("#gd-dit"), pause = z.querySelector("#gd-pause"), choix = z.querySelector("#gd-cat"), gl = null;
 try { gl = cv.getContext("webgl2", { alpha: true, premultipliedAlpha: true, antialias: true, powerPreference: "low-power" }); } catch (e) { gl = null; }
 if (!gl || !E.lumiere) return repli("contexte WebGL2 refusé");
 
@@ -108,11 +108,10 @@ function choisir(n) { sel = ((n % N) + N) % N; choisir.fait = true; survole = -1
 api.aller = choisir;
 api.ranger = function (r) { if (!ORDRES[r]) return; var k = ordre[sel]; api.rangement = r; ordre = ORDRES[r]; sel = ordre.indexOf(k); z.querySelectorAll("[data-r]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-r") === r)); }); lancer(); };
 api.eclairer = function (c) { cat = c; choix.value = c; if (c >= 0) { sel = ordre.indexOf(CATS[c].l[0]); choisir.fait = false; montrer(CATS[c].l[0], false); dit.textContent = CATS[c].titre + ", " + CATS[c].l.length + " logiciels éclairés"; } lancer(); };
-var horloge = 0, avantVeille = null;
+var avantVeille = null;
 api.plein = function (v) {
-  if (v && api.mode !== "webgl2") return; plein = !!v; z.classList.toggle("plein", plein); clearInterval(horloge); survole = -1; choisir.fait = false; peindre.t = 0;
-  function dire() { var d = new Date(); heure.textContent = d.getHours() + "\xa0h\xa0" + ("0" + d.getMinutes()).slice(-2); }
-  if (plein) { avantVeille = [cat, api.rangement]; api.ranger("categories"); dire(); horloge = setInterval(dire, 1000); vue = true; } else if (avantVeille) { cat = avantVeille[0]; api.ranger(avantVeille[1]); avantVeille = null; } lancer();
+  if (v && api.mode !== "webgl2") return; plein = !!v; z.classList.toggle("plein", plein); D.documentElement.classList.toggle("geode-pleine", plein); survole = -1; choisir.fait = false; peindre.t = 0;
+  if (plein) { avantVeille = [cat, api.rangement]; api.ranger("categories"); vue = true; } else if (avantVeille) { cat = avantVeille[0]; api.ranger(avantVeille[1]); avantVeille = null; } lancer();
 };
 z.addEventListener("click", function (e) { var b = e.target.closest("[data-r]"); if (b) api.ranger(b.getAttribute("data-r")); });
 choix.addEventListener("change", function () { api.eclairer(+choix.value); });

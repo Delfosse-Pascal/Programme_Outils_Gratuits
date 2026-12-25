@@ -435,12 +435,14 @@ function commandes() { // faire : une fonction, ou la page où aller
     ["◇", "essai", "L’essai de pureté\xa0: vérifier un installateur", "pages/essai.html"],
     ["✚", "trousse", "La trousse\xa0: les logiciels mis de côté", "pages/trousse.html"],
     ["◉", "écoute", "La salle d’écoute", "pages/ecoute.html"],
-    ["◌", "veille", "Lancer la veille", function () { var v = window.EFFETS && EFFETS.veille; if (v && v.lancer) v.lancer(); else aller("index.html#veille"); }],
+    ["◌", "pause", "Écran de pause, un style au hasard", effet("veille", function (v) { v.lancer(); })],
     ["♪", "son", "Sons d’interface\xa0: activer ou couper", effet("sons", function (s) { s.basculer(); })],
     ["◈", "caméléon", "Caméléon\xa0: chaque fiche impose son thème (activer ou couper)", basculerCameleon],
     ["✦", "mes sites", "Voir tous mes sites", ouvrirGalaxie]
   ].map(function (t) { return { ico: t[0], cle: t[1], lib: t[2], faire: t[3], cmd: true }; });
   commandes.nb = c.length;
+  [["geode", "géode", "la grande géode"], ["stele", "stèle", "l’heure gravée dans la pierre"], ["cristaux", "cristaux", "un cristal pousse par logiciel"], ["noms", "noms", "les noms en grandes lettres"], ["musee", "musée", "un logiciel exposé par minute"]].forEach(function (p) { c.push({ ico: "◌", cle: "pause " + p[1], lib: "Écran de pause\xa0: " + p[2], cmd: true, faire: effet("veille", function (v) { v.lancer(p[0]); }) }); });
+  [["non", "Ne plus afficher l’écran de pause tout seul"], ["oui", "Afficher l’écran de pause tout seul"]].forEach(function (p) { c.push({ ico: "◌", cle: "pause " + p[0], lib: p[1], cmd: true, faire: effet("veille", function (v) { v.regler(p[0] === "oui"); }) }); });
   A.ordre.forEach(function (k) { var n = A.l[k].n; c.push({ ico: "●", cle: "thème " + n.toLowerCase().replace("palette ", ""), lib: "Thème «\xa0" + n + "\xa0»", cmd: true, faire: function () { changerAmbiance(k, ambianceActive()[1]); toast("Thème «\xa0" + n + "\xa0»", A.l[k].g[0]); } }); });
   POLICES.forEach(function (p, i) { c.push({ ico: "Aa", cle: "police " + p[0].toLowerCase(), lib: "Police " + p[0], cmd: true, faire: function () { ecrire("police", p[0]); appliquerPolice(i); toast("Police : " + p[0]); } }); });
   c.forEach(function (x) { var p = x.faire; if (typeof p === "string") x.faire = function () { aller(p); }; });

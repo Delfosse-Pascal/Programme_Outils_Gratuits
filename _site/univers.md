@@ -28,11 +28,21 @@ Elle reçoit les couleurs du thème ou du logiciel regardé, le pointeur (qui r�
 - changement de page : deux moitiés de roche se referment, puis se fendent sur la page suivante ;
 - dock : un bloc de roche ; ses sept boutons sont des tranches d'agate ;
 - allumage : la pierre se fend et le compte des cristaux défile, une fois par session ;
-- veille : la grande géode tourne seule en plein écran et donne l'heure.
+- écran de pause : cinq styles, décrits plus bas.
 
 **Curseur : le goniomètre.** L'instrument qui mesure l'angle des cristaux. Un pivot exactement sur la cible, un rapporteur, deux bras.
 Sur un logiciel, les bras s'ouvrent de 20° à 160° selon le poids du fichier, et quatre facettes se ferment sur la carte. L'étiquette donne le nom, la catégorie, la licence et le poids. Derrière lui, la lumière se disperse en trois rubans.
 Au clic, six cristaux poussent, puis se brisent en 8 à 14 éclats.
+
+**Écrans de pause** (75 s sans action sur l'accueil, 180 s ailleurs ; l'heure et la date toujours affichées ; tirage sans répétition)
+
+| Nom | Famille | Ce qui se passe | L'heure et la date |
+|---|---|---|---|
+| géode | orbite | la grande géode tourne, une catégorie s'éclaire toutes les 9 s, les thèmes défilent (WebGL2 ; sans lui, une agate en CSS) | au pied de la pierre |
+| stèle | écriture | une dalle porte le nom des 26 catégories ; une lampe passe (SVG et CSS) | regravées en or par un burin, à chaque minute |
+| cristaux | croissance | une druse pousse, un cristal par logiciel, haut selon son poids (canvas 2D) | en haut à droite, là où aucun cristal ne monte |
+| noms | typographie | les noms filent en rangées géantes, de sens contraires, aux couleurs du thème | un bandeau plein qui coupe l'écran |
+| musée | carte postale | un logiciel par minute dans un cadre doré ; des visiteurs passent | écrites sur le cartel |
 
 **Modules signature**
 1. **La grande géode** (`geode.js`) : les 283 cristaux dans une cavité ouverte, en WebGL2. Trois rangements : par catégorie, par poids, par ressemblance. On peut éclairer une seule catégorie.

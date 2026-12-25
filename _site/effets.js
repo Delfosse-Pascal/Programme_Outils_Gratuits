@@ -1,4 +1,4 @@
-/* Améthystème : spectre vivant, salle d'écoute, catégories, mur, cristal du jour, spectacle, allumage, veille, garde-fou. La grande géode, l'essai et la trousse ont leur fichier. */
+/* Améthystème : spectre vivant, salle d'écoute, catégories, mur, cristal du jour, spectacle, allumage, écran de pause, garde-fou. La grande géode, l'essai et la trousse ont leur fichier. */
 (function () {
 "use strict";
 var D = document, H = D.documentElement, S = window.SITE;
@@ -12,7 +12,7 @@ function pluriel(n, mot) { return nb(n) + "\xa0" + mot + (n > 1 ? "s" : ""); }
 function remarquable() { return T[Math.floor(Math.random() * T.length)]; }
 
 /* État partagé avec le moteur de lumière */
-var etat = E.etat = { fiche: null, vedette: null, joue: null, bandes: new Float32Array(16), niveau: 0, veille: 0 };
+var etat = E.etat = { fiche: null, vedette: null, joue: null, bandes: new Float32Array(16), niveau: 0 };
 etat.courant = function () { return etat.joue || etat.vedette || etat.fiche; };
 etat.couleurs = function () {
   var s = etat.courant(), cs = H.style, g = ["--g1", "--g2", "--g3"].map(function (n) { return cs.getPropertyValue(n).trim() || "#a04fe0"; });
@@ -270,44 +270,86 @@ function allumage() {
   setTimeout(fin, 1180); D.addEventListener("keydown", fin); D.addEventListener("pointerdown", fin);
 }
 
-/* Veille : la grande géode tourne seule en plein écran et donne l'heure (75 s sans action) */
-var veille = E.veille = { active: false };
+/* Écran de pause (« veille » dans le code) : cinq styles tirés au sort, chacun dans son fichier pause-<nom>.js ; l'heure et la date toujours affichées */
+var PAUSES = window.PAUSES = {}, dernierePause = {}; // gardé aussi en mémoire : le stockage peut être refusé
+function tirerPause(ids) { // sac mélangé : chaque style une fois avant de revenir, jamais deux fois de suite
+  var e = dernierePause; try { e = JSON.parse(localStorage.getItem("pauses")) || e; } catch (x) { /* absent, refusé ou abîmé */ }
+  var sac = [].concat(e.sac || []).filter(function (i) { return ids.indexOf(i) >= 0; });
+  if (!sac.length) {
+    sac = ids.slice();
+    for (var k = sac.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = sac[k]; sac[k] = sac[j]; sac[j] = t; }
+    if (sac[0] === e.dernier) sac.push(sac.shift());
+  }
+  var id = sac.shift(); dernierePause = { sac: sac, dernier: id };
+  try { localStorage.setItem("pauses", JSON.stringify(dernierePause)); } catch (x) { /* la mémoire suffit */ }
+  return id;
+}
+function heureEtDate(d) {
+  return { heure: d.getHours() + "\u00a0h\u00a0" + ("0" + d.getMinutes()).slice(-2),
+    date: new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(d).replace(/ 1 /, " 1er ") };
+}
+function prochaineMinute(d) { return 60000 - (d.getSeconds() * 1000 + d.getMilliseconds()) + 20; }
+var veille = E.veille = { active: false, style: null, styles: ["geode", "stele", "cristaux", "noms", "musee"], tirer: function () { return tirerPause(veille.styles); } };
 function initVeille() {
-  if (PAGE !== "accueil" || !MOD.veille) return;
-  var minut = 0, tour = 0, avant = null, i0 = 0;
-  function mural(v) { if (E.geode && E.geode.plein) E.geode.plein(v); }
-  function armer() { clearTimeout(minut); if (!reduit()) minut = setTimeout(function () { if (reduit()) return; if (!D.hidden && !(E.geode && E.geode.mode === "grille") && !D.querySelector("dialog[open]") && !(D.activeElement && D.activeElement.matches("input, textarea, select"))) lancer(); else armer(); }, 75000); }
-  function lancer() {
-    if (veille.active) return; if (reduit()) return S.toast("La veille est coupée : les animations sont réduites"); if (E.geode && E.geode.mode === "grille") return S.toast("La veille a besoin de la géode en trois dimensions, absente ici");
-    veille.active = true; etat.veille = 1; avant = { y: scrollY, amb: S.ambianceActive() }; H.classList.add("veille"); mural(true);
-    var A = window.AMBIANCES;
-    function pas() {
-      etat.vedette = remarquable(); majCouleurs(); i0++;
-      if (A && A.ordre.length) window.appliquerAmbiance(A.ordre[(A.ordre.indexOf(avant.amb[0]) + i0) % A.ordre.length], avant.amb[1]);
-      D.dispatchEvent(new CustomEvent("ambiance"));
+  if (!MOD.veille) return;
+  var attente = ((window.PAUSE || {})[PAGE === "accueil" ? "accueil" : "pages"] || 180) * 1000, GESTES = ["mousemove", "keydown", "pointerdown", "touchstart", "wheel"], coins = [[-1.5, -1.5], [1.5, 1.5], [-1.5, 1.5], [1.5, -1.5]];
+  var minut = 0, suite = 0, tic = 0, raf = 0, essai = 0, tours = 0, t0 = 0, der = 0, coupee = S.lire("pause") === "non", avant = null, zone = null, decor = null, horloge = null, heure = null, date = null, style = null;
+  function libre() { // rien d'ouvert, rien en cours, rien de choisi
+    var a = D.activeElement, s = getSelection();
+    return !D.hidden && !D.querySelector('dialog[open], #essai-liste [aria-busy="true"]') && !(a && a.matches("input, textarea, select")) && !(s && !s.isCollapsed && String(s).trim());
+  }
+  function armer() { clearTimeout(minut); if (!coupee) minut = setTimeout(function () { if (libre()) lancer(); else armer(); }, attente); }
+  function essayer(f) { try { return f(); } catch (e) { console.warn("effets.js : écran de pause", veille.style, e); quitter(); if (zone) zone.removeAttribute("data-style"); } } // un style qui casse laisse l'heure et la date seules
+  function quitter() { var s = style; style = null; cancelAnimationFrame(raf); raf = 0; try { if (s && s.sortir) s.sortir(); } catch (e) { console.warn("effets.js : sortie d'un écran de pause", e); } if (decor) decor.remove(); decor = null; }
+  function dire() {
+    var d = new Date(), t = heureEtDate(d), c = coins[tours++ % 4]; heure.textContent = t.heure; date.textContent = t.date; heure.setAttribute("datetime", ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2)); date.setAttribute("datetime", d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2));
+    zone.style.setProperty("--dx", c[0] + "vw"); zone.style.setProperty("--dy", c[1] + "vh"); // rien ne reste au même endroit : l'écran ne marque pas
+    if (style && style.minute) essayer(function () { style.minute(t.heure); });
+    clearTimeout(tic); tic = setTimeout(dire, prochaineMinute(d));
+  }
+  function boucle(t) { raf = 0; if (!style || !style.image || D.hidden) return; if (t - der >= 32) { der = t; essayer(function () { style.image((t - t0) / 1000); }); } if (style) raf = requestAnimationFrame(boucle); }
+  function montrer(nom) {
+    var k = ++essai; veille.style = nom;
+    function poser() {
+      if (!veille.active || k !== essai) return; quitter(); if (!PAUSES[nom]) return zone.removeAttribute("data-style"); // fichier absent : l'heure et la date seules
+      decor = D.createElement("div"); decor.className = "ps-decor"; zone.insertBefore(decor, horloge); zone.setAttribute("data-style", nom); style = PAUSES[nom]; t0 = der = performance.now(); var fige = reduit();
+      essayer(function () { style.entrer(decor, { zone: zone, horloge: horloge, heure: heure, fige: fige, vif: function () { return veille.active && k === essai; } }); if (style.minute) style.minute(heure.textContent); if (fige && style.image) style.image(1e4); });
+      if (!fige && decor) { decor.animate([{ opacity: 0 }, { opacity: 1 }], 1000); if (style && style.image && !raf) raf = requestAnimationFrame(boucle); }
     }
-    S.index(function (c) { if (!c || !veille.active) return; pas(); tour = setInterval(pas, 9000); });
-    setTimeout(function () { ["mousemove", "keydown", "pointerdown", "touchstart", "wheel"].forEach(function (ev) { D.addEventListener(ev, arreterVeille, { once: true, capture: true }); }); }, 300);
+    if (PAUSES[nom]) poser(); else S.script(S.R + "_site/pause-" + nom + ".js", poser);
+  }
+  function lancer(nom) {
+    nom = veille.styles.indexOf(nom) >= 0 ? nom : null; if (veille.active) { if (nom && nom !== veille.style) montrer(nom); return; }
+    clearTimeout(minut); avant = { y: scrollY, amb: S.ambianceActive() }; veille.active = true; H.classList.add("veille");
+    zone = D.createElement("div"); zone.id = "pause"; zone.setAttribute("aria-hidden", "true"); zone.innerHTML = '<p class="ps-horloge"><time class="ps-heure"></time> <time class="ps-date"></time></p>';
+    horloge = zone.firstChild; heure = horloge.firstChild; date = horloge.lastChild; D.body.appendChild(zone); dire();
+    if (!reduit()) { if (E.lumiere) E.lumiere.figer(12); suite = setInterval(function () { montrer(veille.tirer()); }, 300000); } // le fond caché s'arrête
+    montrer(nom || veille.tirer());
+    setTimeout(function () { if (veille.active) GESTES.forEach(function (n) { D.addEventListener(n, arreter, true); }); }, 300);
   }
   // le geste du réveil n'agit pas sur la page cachée (une souris bouge avant le clic)
   var reveil = -1e9, appui = 0;
   addEventListener("pointerdown", function (x) { appui = x.timeStamp; if (appui - reveil < 400) x.stopImmediatePropagation(); }, true);
   ["pointerup", "mousedown", "click", "auxclick"].forEach(function (n) { addEventListener(n, function (x) { if ((x.detail || n === "pointerup") && appui - reveil < 400) { x.preventDefault(); x.stopImmediatePropagation(); } }, true); });
-  function arreterVeille(e) {
-    if (!veille.active) return;
+  function immobile(e) { return e && e.type === "mousemove" && e.movementX === 0 && e.movementY === 0; } // Chrome en envoie un quand un calque passe sous la souris
+  function arreter(e) {
+    if (!veille.active || immobile(e)) return;
     if (e && (e.key === "Enter" || e.key === " ")) {
       var stop = function (x) { if (x === e || x.repeat) { x.preventDefault(); x.stopPropagation(); } }; stop(e); // touche tenue : ses répétitions aussi
       addEventListener("keydown", stop, true); addEventListener("keyup", function () { removeEventListener("keydown", stop, true); }, { once: true, capture: true });
     }
     else if (e) { reveil = e.timeStamp; if (e.type === "pointerdown" || e.key === "Escape") e.stopPropagation(); }
-    veille.active = false; etat.veille = 0; etat.vedette = null; clearInterval(tour); H.classList.remove("veille"); mural(false);
-    window.appliquerAmbiance(avant.amb[0], avant.amb[1]); D.dispatchEvent(new CustomEvent("ambiance"));
-    scrollTo({ top: avant.y, behavior: "instant" }); armer();
+    veille.active = false; veille.style = null; essai++; clearInterval(suite); clearTimeout(tic); GESTES.forEach(function (n) { D.removeEventListener(n, arreter, true); });
+    zone.remove(); H.classList.remove("veille"); quitter(); zone = horloge = heure = date = null;
+    if (S.ambianceActive().join() !== avant.amb.join()) { window.appliquerAmbiance(avant.amb[0], avant.amb[1]); D.dispatchEvent(new CustomEvent("ambiance")); }
+    if (E.lumiere && !reduit()) E.lumiere.reprendre(); scrollTo({ top: avant.y, behavior: "instant" }); armer();
   }
-  veille.lancer = lancer; veille.arreter = arreterVeille;
-  if (location.hash === "#veille") { history.replaceState(null, "", location.pathname + location.search); setTimeout(lancer, 600); } // demandée depuis une autre page
-  addEventListener("storage", function (e) { if (veille.active && /^(ambiance|mode|cameleon)$/.test(e.key)) avant.amb = S.ambianceActive(); }); // changé dans une autre fenêtre
-  ["mousemove", "keydown", "pointerdown", "scroll", "touchstart"].forEach(function (ev) { addEventListener(ev, function () { if (!veille.active) armer(); }, { passive: true, capture: ev !== "scroll" }); }); 
+  veille.lancer = lancer; veille.arreter = arreter;
+  veille.regler = function (oui) { coupee = !oui; S.ecrire("pause", oui ? "oui" : "non"); armer(); S.toast(oui ? "L’écran de pause reviendra tout seul" : "L’écran de pause ne viendra plus tout seul"); };
+  D.addEventListener("visibilitychange", function () { if (!veille.active || D.hidden) return; dire(); if (style && style.image && !raf && !reduit()) raf = requestAnimationFrame(boucle); });
+  addEventListener("beforeprint", function () { arreter(); });
+  addEventListener("storage", function (e) { if (e.key === "pause") { coupee = e.newValue === "non"; armer(); } else if (veille.active && /^(ambiance|mode|cameleon)$/.test(e.key)) avant.amb = S.ambianceActive(); }); // changé dans une autre fenêtre
+  ["mousemove", "keydown", "pointerdown", "scroll", "touchstart", "wheel"].forEach(function (ev) { addEventListener(ev, function (e) { if (!veille.active && !immobile(e)) armer(); }, { passive: true, capture: ev !== "scroll" }); });
   armer();
 }
 

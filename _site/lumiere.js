@@ -82,7 +82,7 @@ function image(now) {
 }
 function boucle(now) {
   raf = 0; if (D.hidden || !visible || api.mode !== "webgl2") return;
-  if (!(E.etat && E.etat.veille) || now - dernier >= 32) { image(now); mesures.push(now); while (now - mesures[0] > 1000) mesures.shift(); api.ips = mesures.length; } // 30 i/s en veille
+  image(now); mesures.push(now); while (now - mesures[0] > 1000) mesures.shift(); api.ips = mesures.length;
   raf = requestAnimationFrame(boucle);
 }
 function demarrer() { if (!raf && !api.fige && !REDUIT && api.mode === "webgl2") raf = requestAnimationFrame(boucle); }
